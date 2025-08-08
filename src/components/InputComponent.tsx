@@ -1,6 +1,7 @@
 import React from 'react'
 import { KeyboardTypeOptions, StyleSheet } from 'react-native';
 import { TextInput } from 'react-native-gesture-handler';
+import { styles } from '../theme/appTheme';
 
 
 interface Props {
@@ -21,11 +22,3 @@ export const InputComponent = ({placeholder, keyboardType, value, onChangeText }
         ></TextInput>
     )
 }
-
-const styles=StyleSheet.create({
-    inputText:{
-        backgroundColor: '#f1f4f5',
-        paddingHorizontal: 20,
-        borderRadius: 10
-    }
-})

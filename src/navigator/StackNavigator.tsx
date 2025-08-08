@@ -17,7 +17,7 @@ export const StackNavigator = () => {
             }
         }}
         >
-            <Stack.Screen name="Pantalla1" options={{title: "Bienvenido"}} component={Screen1} />
+            <Stack.Screen name="Pantalla1" options={{title: "Bienvenido", headerShown:false}} component={Screen1} />
             <Stack.Screen name="Pantalla2" options={{title: "Formulario"}} component={Screen2} />
         </Stack.Navigator>
     );

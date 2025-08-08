@@ -11,8 +11,10 @@ export const Screen1 = () => {
         <View style={styles.container}>
             <Text style={styles.title}>Bienvenido!</Text>
             <Image source={require('../image/aplicaciones-moviles.jpg')} style={styles.image}></Image>
-            <Button title='Acceder'
+            <View style={styles.buttonContainer}>
+                <Button title='Acceder' color='#2980b9'
                 onPress={() => navigation.dispatch(CommonActions.navigate({ name: 'Pantalla2' }))}></Button>
+            </View>
         </View>
     )
 }
